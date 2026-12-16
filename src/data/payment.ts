@@ -1,7 +1,7 @@
 import type { PaymentMethod, SectionCopy } from "@/types/content";
 
 export const paymentCopy: SectionCopy = {
-  index: "07",
+  index: "06",
   label: "Forma de pagamento",
   title: { start: "Pagamento", highlight: "simples", end: ", por Pix" },
 };

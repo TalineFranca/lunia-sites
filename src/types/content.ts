@@ -45,24 +45,6 @@ export interface SiteType {
   idealFor: string[];
 }
 
-export interface PricingPlan {
-  name: string;
-  /** Etiqueta pequena acima do nome, ex.: "Opcional" */
-  tag?: string;
-  /** Texto antes do valor, ex.: "a partir de" */
-  pricePrefix?: string;
-  price: string;
-  /** Texto depois do valor, ex.: "/mês" */
-  priceSuffix?: string;
-  summary: string;
-  includes: string[];
-  /** Linhas de detalhe, como rodadas de ajuste e prazo */
-  details: { label: string; value: string }[];
-  ctaLabel: string;
-  /** Mensagem pronta enviada no WhatsApp ao clicar no botão do card */
-  whatsappMessage: string;
-}
-
 export type PaymentIcon = "pix" | "card" | "split";
 
 export interface PaymentMethod {

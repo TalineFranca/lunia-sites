@@ -1,13 +1,18 @@
 import type { FaqItem, SectionCopy } from "@/types/content";
 
 export const faqCopy: SectionCopy = {
-  index: "09",
+  index: "08",
   label: "Perguntas frequentes",
   title: { start: "Ficou alguma", highlight: "dúvida", end: "?" },
   intro: "Reunimos as perguntas que mais aparecem. Se a sua não estiver aqui, é só chamar no WhatsApp.",
 };
 
 export const faqItems: FaqItem[] = [
+  {
+    question: "Quanto custa um site?",
+    answer:
+      "Depende do que o seu negócio precisa: o tipo de site, a quantidade de páginas e as funcionalidades. Por isso, cada projeto recebe um orçamento próprio. É só chamar no WhatsApp e contar um pouco sobre o seu negócio: a conversa é sem compromisso e você recebe uma proposta com o valor, o prazo e tudo o que está incluso, antes de começar. A manutenção mensal e funcionalidades extras, como agendamento online, blog ou integrações, também são orçadas na proposta.",
+  },
   {
     question: "Quanto tempo leva para o site ficar pronto?",
     answer:

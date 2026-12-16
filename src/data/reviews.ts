@@ -1,7 +1,7 @@
 import type { SectionCopy } from "@/types/content";
 
 export const reviewsCopy: SectionCopy = {
-  index: "08",
+  index: "07",
   label: "Avaliações",
   title: { start: "O que dizem", highlight: "por aí" },
   intro:

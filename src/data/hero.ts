@@ -10,7 +10,7 @@ export const hero = {
   description:
     "A Lunia cria sites e landing pages com a cara do seu negócio. Você acompanha cada etapa e sabe quanto vai pagar desde o início.",
   ctaLabel: "Pedir orçamento no WhatsApp",
-  secondaryLink: { label: "Ver preços", href: "#precos" },
+  secondaryLink: { label: "Ver projetos", href: "#projetos" },
   /** Garantias curtas exibidas logo abaixo do botão */
   guarantees: ["Funciona no celular", "Botão direto para o WhatsApp", "Você recebe todos os acessos"],
   /** Anotação escrita à mão ao lado da lua */

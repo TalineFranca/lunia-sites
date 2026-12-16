@@ -40,14 +40,13 @@ Todos os textos ficam em `src/data/`, um arquivo por seção, na ordem em que ap
 | Tipos de site | `src/data/siteTypes.ts` |
 | Projetos demonstrativos | `src/data/projects.ts` (imagens em `public/projetos/`) |
 | Como funciona | `src/data/process.ts` |
-| **Preços e prazos** | `src/data/pricing.ts` |
 | Formas de pagamento | `src/data/payment.ts` |
 | Avaliações | `src/data/reviews.ts` |
 | Perguntas frequentes | `src/data/faq.ts` |
 | Chamada final | `src/data/finalCta.ts` |
 | Título, descrição e Open Graph | `index.html` |
 
-**Preços e prazos:** ficam em `pricing.ts` (cards de preço) e `faq.ts` (resposta sobre prazos). Se algum valor ainda não estiver definido, escreva entre colchetes, como `[PREÇO]` ou `[PRAZO]`: ele aparece destacado em amarelo no site até ser preenchido.
+**Orçamento e prazos:** o site não mostra preços; o valor é passado no orçamento, pelo WhatsApp. As respostas sobre valor e prazos ficam em `faq.ts`. Se algum valor ainda não estiver definido, escreva entre colchetes, como `[PRAZO]`: ele aparece destacado em amarelo no site até ser preenchido.
 
 **Títulos com destaque:** os títulos são escritos como `{ start, highlight, end }`. A parte em `highlight` aparece em itálico roxo, com o traço amarelo embaixo.
 
