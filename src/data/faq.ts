@@ -51,6 +51,6 @@ export const faqItems: FaqItem[] = [
   {
     question: "Como funciona o pagamento?",
     answer:
-      "O pagamento é feito por Pix. O valor e os dados para pagamento vão junto com a proposta, combinados antes de começar.",
+      "O pagamento pode ser feito por Pix ou cartão de crédito. No cartão, há um acréscimo de 5% referente à taxa da maquininha. O valor e os dados para pagamento vão junto com a proposta, combinados antes de começar.",
   },
 ];
