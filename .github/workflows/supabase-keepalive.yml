@@ -1,0 +1,32 @@
+# Mantém o projeto do Supabase ativo.
+# No plano gratuito, o Supabase pausa o projeto depois de cerca de uma semana sem uso,
+# e as avaliações do site param de carregar. Esta tarefa faz uma consulta leve
+# às avaliações a cada 3 dias, o que conta como uso.
+#
+# A chave abaixo é a "publishable key", a mesma que já vai no site publicado:
+# ela é pública e só permite o que as políticas da tabela liberam.
+# Se trocar o projeto ou a chave no Supabase, atualize os dois valores aqui também.
+
+name: Manter Supabase ativo
+
+on:
+  schedule:
+    - cron: "0 12 */3 * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: https://ufhtasivhgyxljpbctss.supabase.co
+      SUPABASE_KEY: sb_publishable_P7Uw-9T5UqtLZr4EB13jKg_9ACnTv5v
+    steps:
+      - name: Consultar avaliações
+        run: |
+          status=$(curl -sS -m 30 -o /dev/null -w "%{http_code}" \
+            "$SUPABASE_URL/rest/v1/reviews?select=id&limit=1" \
+            -H "apikey: $SUPABASE_KEY" \
+            -H "Authorization: Bearer $SUPABASE_KEY")
+          echo "Resposta do Supabase: $status"
+          test "$status" = "200"
